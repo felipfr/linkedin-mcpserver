@@ -2,6 +2,10 @@
 
 A powerful Model Context Protocol server for LinkedIn API integration
 
+<a href="https://glama.ai/mcp/servers/@felipfr/linkedin-mcpserver">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@felipfr/linkedin-mcpserver/badge" alt="LinkedIn Server MCP server" />
+</a>
+
 ## 📋 Overview
 
 LinkedIn MCP Server brings the power of the LinkedIn API to your AI assistants through the Model Context Protocol (MCP). This TypeScript server empowers AI agents to interact with LinkedIn data, search profiles, find jobs, and even send messages.
