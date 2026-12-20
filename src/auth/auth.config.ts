@@ -67,7 +67,7 @@ export class AuthConfig {
       return this.configurationValidationSchema.parse(process.env)
     } catch (error) {
       if (error instanceof z.ZodError) {
-        const errorDetails = error.errors.map((err) => `${err.path.join('.')}: ${err.message}`).join(', ')
+        const errorDetails = error.issues.map((err) => `${err.path.join('.')}: ${err.message}`).join(', ')
         this.logger.error(`Environment validation failed: ${errorDetails}`)
         throw new Error(`Missing or invalid environment variables: ${errorDetails}`)
       }
